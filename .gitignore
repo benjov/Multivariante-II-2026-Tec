@@ -37,3 +37,6 @@ Data_embedding.csv
 df_pca_10.xlsx
 labels_*.csv
 __MACOSX/
+
+# Bases de la Secretaría de Salud que descarga el cuaderno de COVID (~320 MB)
+**/datos_ssa/
